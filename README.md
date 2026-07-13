@@ -1,3 +1,7 @@
+> [!NOTE]
+> This repository is archived and no longer maintained.
+> Its page-inspection concepts are being consolidated into [Website Change Monitor Lite](https://github.com/Mr-sanabi/website-change-monitor-lite), which is the maintained project for monitoring and analyzing web page content.
+
 # Keyword Page Scanner
 
 Keyword Page Scanner is a small Python CLI tool that scans webpages for specific keywords and exports matching results to a CSV file.
